@@ -1,10 +1,10 @@
 proxies:
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_1|779KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT-US|SP-HK"
+      name: "\U0001F1ED\U0001F1F0HK_1|2.5MB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|GPT-HK|SP-HK"
       network: ws
       port: "443"
-      server: 104.26.1.1
+      server: 162.159.128.1
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -13,15 +13,134 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.103 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_1|1.7MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_1|1.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
       network: ws
       port: "443"
-      server: 144.225.130.48
+      server: 104.18.7.34
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.104 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_2|546KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 104.16.128.11
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_3|1.1MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 104.16.98.7
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_4|3.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 104.17.44.9
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_5|3.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 104.25.0.1
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.86 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_6|2.6MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 104.17.2.7
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_7|889KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 104.20.1.1
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX2 Build/HUAWEITRT-LX2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/59.0.3071.125 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_8|2.5MB/s|9%|TK-TTP|YT-CN|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 104.18.34.34
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -35,10 +154,10 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_2|1.9MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_9|1.1MB/s|9%|YT-CN|NF-US|GPT⁺|CL-US"
       network: ws
       port: "443"
-      server: 50.114.236.13
+      server: 192.236.222.254
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -47,15 +166,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.103 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_1|3.9MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      name: "\U0001F1FA\U0001F1F8US_10|1.1MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
       network: ws
       port: "443"
-      server: 54.116.249.102
+      server: 168.222.0.251
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -64,15 +183,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.186 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_2|788KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT-US|CL-US|SP-HK"
+      name: "\U0001F1FA\U0001F1F8US_11|2.4MB/s|9%|TK-TTP|YT-CN|NF-US|D+-US|GPT⁺-US|CL-US|SP-US"
       network: ws
-      port: "443"
-      server: 68.64.178.42
+      port: "8443"
+      server: 31.58.50.110
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -81,15 +200,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.111 Safari/537.36 MVisionPlayer/1.0.0.0
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_3|993KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_12|1.5MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
-      port: "443"
-      server: 144.225.6.223
+      port: "8443"
+      server: 192.155.85.108
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -98,15 +217,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.86 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_4|1.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|CL-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_13|2.5MB/s|9%|TK-TTP|YT-US|NF-US|GPT-US|GM-US|CL-US|SP-US"
       network: ws
-      port: "443"
-      server: 64.177.113.100
+      port: "8443"
+      server: 159.54.182.204
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -115,12 +234,250 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.94 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.71 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_2|1.3MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      name: "\U0001F1F0\U0001F1F7KR_1|1.0MB/s|9%|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 64.176.230.50
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_14|1.6MB/s|9%|TK-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 149.248.5.85
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_15|1.2MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|SP-US"
+      network: ws
+      port: "443"
+      server: cnamefuckxxs.yuchen.icu
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_16|1.2MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 107.174.35.217
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_2|800KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      network: ws
+      port: "8443"
+      server: 64.176.226.26
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_1|2.0MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 64.176.54.186
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L21 Build/HUAWEICAM-L21; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/62.0.3202.84 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_17|2.0MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: fn.130519.xyz
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.86 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_2|536KB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 64.176.53.200
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_18|1.0MB/s|9%|TK-TTP|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 162.243.149.19
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.71 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_19|1.9MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 66.154.113.127
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like Gecko) Chrome/26.0.1410.64 Safari/537.31
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_1|2.2MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 207.148.79.171
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_20|534KB/s|9%|TK-TTP|YT-CN|NF-US|D+-US|GPT⁺-HK|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 150.230.41.112
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko) Slackware/Chrome/12.0.742.100 Safari/534.30
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_3|1.2MB/s|9%|YT-JP|NF|GPT-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 207.65.189.9
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_21|3.0MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 44.240.99.186
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; SM-J120M Build/LMY47X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_3|4.8MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
       network: ws
       port: "443"
       server: 123.111.169.70
@@ -132,15 +489,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.89 Safari/537.36
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_5|556KB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_22|1.8MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
       port: "443"
-      server: 162.35.105.41
+      server: 23.95.148.8
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -149,15 +506,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_6|692KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
+      name: "\U0001F1EF\U0001F1F5JP_4|5.0MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
       network: ws
       port: "443"
-      server: 152.53.194.202
+      server: 154.19.187.5
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -166,15 +523,66 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+            User-Agent: Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_7|818KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_23|1.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
       network: ws
       port: "8443"
-      server: 15.204.83.44
+      server: 138.128.220.159
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/48.0.2564.109 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_4|842KB/s|9%|TK-SG|YT-CN|NF-JP|D+-KR|GPT⁺-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 158.247.210.172
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_2|861KB/s|9%|TK-SG|YT-CN|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 207.148.120.87
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1713 Build/MRA58K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_5|545KB/s|YT-JP|NF-JP|GPT⁺|GM-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 23.27.201.128
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -188,10 +596,10 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_3|936KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT-US|CL-US|SP-HK"
+      name: "\U0001F1FA\U0001F1F8US_24|2.5MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
       network: ws
-      port: "443"
-      server: cloudflare.182682.xyz
+      port: "8443"
+      server: 91.210.165.19
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -200,15 +608,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.76 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_4|2.0MB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|GPT⁺-US|SP-HK"
+      name: "\U0001F1FA\U0001F1F8US_25|2.1MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
       network: ws
       port: "443"
-      server: cf.877771.xyz
+      server: 15.204.80.151
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -217,15 +625,15 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.111 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_8|1.4MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      name: "\U0001F1F8\U0001F1ECSG_3|1.7MB/s|9%|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
       network: ws
       port: "443"
-      server: 198.23.187.242
+      server: 45.77.243.66
       servername: next-1ez.pages.dev
       tls: true
       type: vless
@@ -234,11 +642,433 @@ proxies:
       ws-opts:
         headers:
             Host: next-1ez.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.81 Safari/537.36
         path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
       xudp: true
     - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_5|659KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-US|SP-HK"
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_26|1.7MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 91.90.195.68
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_27|1.2MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "8443"
+      server: 173.249.221.97
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.75 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_6|720KB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 64.110.101.181
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17 (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_4|2.2MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 66.42.61.215
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.116 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_28|1.2MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 66.154.102.196
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_29|3.3MB/s|9%|TK-TTP|YT-CN|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: bestcf.030101.xyz
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_30|766KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 95.182.101.185
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L21 Build/HUAWEICAM-L21; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/62.0.3202.84 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_31|1.1MB/s|9%|YT-US|NF-US|D+-US|GPT⁺|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 205.186.76.251
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.86 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_32|1.0MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 34.136.112.104
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.79 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_33|987KB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 38.180.6.148
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_34|961KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "8443"
+      server: 159.195.234.213
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/59.0.3071.115 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_35|2.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: "8443"
+      server: 172.245.244.62
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_2|3.1MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: cf.0sm.com
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.103 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_5|541KB/s|9%|TK-SG|YT-CN|NF-JP|D+-KR|GPT⁺-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 141.164.34.193
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_5|1.7MB/s|9%|NF-SG|D+-SG|GPT⁺|GM-SG|CL-SG"
+      network: ws
+      port: "8443"
+      server: 161.118.198.6
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_6|684KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 172.93.186.31
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_6|1.1MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 54.116.249.102
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_7|3.2MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 139.180.144.145
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.181 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_8|558KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 149.28.139.185
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.139 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_3|806KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: 95.182.95.204
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.63 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F9\U0001F1FCTW_1|2.6MB/s|9%|TK-SG|YT-CN|NF-HK|D+-TW|SP-TW"
+      network: ws
+      port: "443"
+      server: 140.115.53.51
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_36|2.1MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 149.28.89.69
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.101 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_4|3.2MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: cfip.1323123.xyz
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_37|2.2MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 144.202.116.12
+      servername: next-1ez.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 074b4a8f-9302-42d4-9225-d28e57e7acad
+      ws-opts:
+        headers:
+            Host: next-1ez.pages.dev
+            User-Agent: Mozilla/5.0 (Unknown; Linux) AppleWebKit/538.1 (KHTML, like Gecko) Chrome/v1.0.0 Safari/538.1
+        path: /074b4a8f-9302-42d4-9225-d28e57e7acad?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      name: "\U0001F1ED\U0001F1F0HK_5|3.0MB/s|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-US|SP-HK"
+      network: ws
+      port: 443
+      server: 104.26.1.1
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1ED\U0001F1F0HK_6|2.5MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-US|SP-HK"
       network: ws
       port: 443
       server: 162.159.128.1
@@ -252,7 +1082,7 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_6|1.5MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-US|SP-HK"
+      name: "\U0001F1ED\U0001F1F0HK_7|3.1MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-US|SP-HK"
       network: ws
       port: 443
       server: 172.67.72.4
@@ -266,10 +1096,10 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_7|629KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-US|SP-HK"
+      name: "\U0001F1ED\U0001F1F0HK_8|2.5MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-US|SP-HK"
       network: ws
       port: 443
-      server: cfip.1323123.xyz
+      server: cf.0sm.com
       servername: apex-aas.pages.dev
       tls: true
       type: vless
@@ -280,10 +1110,10 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1EF\U0001F1F5JP_1|4.6MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-US|GM-JP|SP-JP"
+      name: "\U0001F1EF\U0001F1F5JP_7|3.9MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-US|GM-JP|SP-JP"
       network: ws
       port: 443
-      server: 54.64.190.109
+      server: 60.130.209.253
       servername: apex-aas.pages.dev
       tls: true
       type: vless
@@ -294,7 +1124,21 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1F0\U0001F1F7KR_3|671KB/s|9%|YT-KR|NF-JP|D+-KR|GPT⁺-US|GM-KR|SP-KR"
+      name: "\U0001F1EF\U0001F1F5JP_8|984KB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-US|GM-JP"
+      network: ws
+      port: 443
+      server: 138.2.44.32
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F0\U0001F1F7KR_7|4.4MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-US|GM-KR|SP-KR"
       network: ws
       port: 443
       server: 123.111.169.70
@@ -308,7 +1152,147 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_9|1.1MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      name: "\U0001F1F0\U0001F1F7KR_8|1.6MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-US|GM-KR|SP-KR"
+      network: ws
+      port: 443
+      server: 64.176.230.50
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F0\U0001F1F7KR_9|570KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-US|GM-KR|SP-KR"
+      network: ws
+      port: 443
+      server: 158.247.220.241
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F0\U0001F1F7KR_10|1.6MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-US|GM-KR|SP-KR"
+      network: ws
+      port: 443
+      server: 141.164.44.60
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_9|2.3MB/s|9%|TK-SG|YT-ID|NF-SG|D+-SG|GPT⁺-US|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 149.28.148.20
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_10|2.9MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-US|GM-SG|SP-SG"
+      network: ws
+      port: 8443
+      server: 207.148.77.84
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_11|1.4MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-US|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 203.55.176.251
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_12|1.1MB/s|9%|NF-SG|D+-SG|GPT⁺-US"
+      network: ws
+      port: 2053
+      server: 217.15.167.34
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_13|791KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-US|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 45.92.158.166
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F9\U0001F1FCTW_2|918KB/s|9%|TK-SG|YT-TW|NF-HK|D+-TW|GPT⁺-US|GM-TW|SP-TW"
+      network: ws
+      port: 443
+      server: 140.115.53.51
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_38|653KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|SP-US"
+      network: ws
+      port: 443
+      server: 144.225.130.125
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_39|3.2MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
       port: 443
       server: 45.15.124.116
@@ -322,7 +1306,119 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_10|583KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_40|2.3MB/s|9%|TK-TTP|YT-CN|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 138.128.220.159
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_41|579KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 174.138.46.11
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_42|2.1MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 191.222.247.114
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_43|2.8MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 104.248.208.69
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_44|908KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 23.27.245.165
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_45|2.3MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 45.55.99.117
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_46|669KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 2053
+      server: 130.12.47.179
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_47|570KB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 173.249.206.215
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_48|2.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
       port: 443
       server: 104.168.152.245
@@ -336,7 +1432,7 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_11|881KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_49|1.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
       port: 443
       server: 50.114.236.13
@@ -350,10 +1446,10 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_12|1.1MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US"
+      name: "\U0001F1FA\U0001F1F8US_50|950KB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
       port: 443
-      server: 147.182.242.22
+      server: 142.4.38.198
       servername: apex-aas.pages.dev
       tls: true
       type: vless
@@ -364,7 +1460,21 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_13|952KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US"
+      name: "\U0001F1FA\U0001F1F8US_51|2.7MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 205.186.76.242
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_52|908KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
       port: 443
       server: 95.182.101.185
@@ -378,10 +1488,136 @@ proxies:
             Host: apex-aas.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_14|673KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      name: "\U0001F1FA\U0001F1F8US_53|2.0MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 2053
+      server: 107.172.90.61
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_54|1.1MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 216.155.157.220
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_55|1.9MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 198.23.150.223
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_56|2.6MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: cloudflare.182682.xyz
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_57|2.4MB/s|9%|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
       network: ws
       port: 443
       server: 198.46.139.188
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_58|1.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 15.204.106.24
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_59|2.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 192.193.104.25
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_60|2.1MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 193.233.87.222
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_61|712KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 159.54.182.204
+      servername: apex-aas.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: c884dae1-d53a-4b66-b81e-9aa2f64889a1
+      ws-opts:
+        headers:
+            Host: apex-aas.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_62|766KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 129.146.142.149
       servername: apex-aas.pages.dev
       tls: true
       type: vless
