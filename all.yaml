@@ -1,7 +1,92 @@
 proxies:
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_1|3.7MB/s|9%|TK-SG|YT-CN|NF-JP|D+-JP|GPT-JP|CL-JP|SP-JP"
+      name: "\U0001F1ED\U0001F1F0HK_1|840KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: 172.67.72.4
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX2 Build/HUAWEITRT-LX2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/59.0.3071.125 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_2|585KB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: 104.26.1.1
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_3|2.0MB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: 162.159.128.1
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_1|3.7MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 54.199.129.8
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_1|628KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 193.233.87.222
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_2|2.9MB/s|9%|TK-SG|YT-CN|NF-JP|D+-JP|GPT⁺-JP|CL-JP|SP-JP"
       network: ws
       port: "443"
       server: 52.193.226.127
@@ -13,15 +98,15 @@ proxies:
       ws-opts:
         headers:
             Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.111 Safari/537.36 MVisionPlayer/1.0.0.0
         path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_1|3.4MB/s|SP-KR"
+      name: "\U0001F1EF\U0001F1F5JP_3|2.5MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-JP|GM-JP|CL-JP|SP-JP"
       network: ws
       port: "443"
-      server: 140.245.70.145
+      server: 64.176.54.186
       servername: 5mnwt1op.pages.dev
       tls: true
       type: vless
@@ -30,29 +115,12 @@ proxies:
       ws-opts:
         headers:
             Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/31.0.1650.57 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
         path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_1|687KB/s|3%|YT-CN|NF-HK|GPT⁺"
-      network: ws
-      port: "8443"
-      server: 43.161.233.40
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_2|5.0MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      name: "\U0001F1F0\U0001F1F7KR_1|3.0MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|SP-KR"
       network: ws
       port: "443"
       server: 54.116.249.102
@@ -64,12 +132,505 @@ proxies:
       ws-opts:
         headers:
             Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
+            User-Agent: Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
         path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_3|2.5MB/s|GPT-KR"
+      name: "\U0001F1F0\U0001F1F7KR_2|753KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 158.247.220.241
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.1 Safari/533.2
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_4|3.2MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 64.176.44.23
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_3|2.8MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 54.180.151.15
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.94 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_5|2.6MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 161.33.29.51
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_6|670KB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 141.147.152.9
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_4|2.0MB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: cf.877771.xyz
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.139 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_2|2.1MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 40.160.252.64
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_3|2.0MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 38.49.42.83
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_5|958KB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: cf.0sm.com
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_1|2.5MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 103.25.202.25
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F9\U0001F1FCTW_1|1.2MB/s|9%|TK-SG|YT-TW|NF-HK|D+-TW|GM-TW|SP-TW"
+      network: ws
+      port: "443"
+      server: 140.115.53.51
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_2|765KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 18.143.168.219
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_4|1.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "8443"
+      server: 97.64.17.82
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.7 (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_5|867KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 158.94.173.145
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.75 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1E8\U0001F1E6CA_1|701KB/s|9%|YT-CA|NF-US|D+-US|GPT⁺|GM-US|CL-US|SP-CA"
+      network: ws
+      port: "443"
+      server: 23.95.148.8
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_4|1.2MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 158.247.210.172
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_6|1.9MB/s|9%|TK-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 40.160.239.172
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_7|2.4MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 152.69.200.216
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.81 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_7|642KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|CL-US|SP-US"
+      network: ws
+      port: "2053"
+      server: 73.161.30.135
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_3|1.0MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 5.223.95.244
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.76 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_8|545KB/s|NF-US|GPT⁺-US|GM-US|CL-US"
+      network: ws
+      port: "8443"
+      server: 23.95.252.186
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_4|941KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 5.223.52.82
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_5|2.1MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 149.28.154.5
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_8|2.0MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 64.176.34.130
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_6|578KB/s|9%|TK-SG|NF-SG|D+-SG|GPT⁺-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 161.118.211.215
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_6|639KB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: 82.22.31.122
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_5|666KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT-KR|GM-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 141.164.44.60
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi 4X Build/N2G47H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_7|563KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 5.223.21.240
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_7|2.5MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|SP-HK"
+      network: ws
+      port: "443"
+      server: cloudflare.182682.xyz
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.139 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_6|928KB/s|9%"
       network: ws
       port: "443"
       server: 140.245.65.122
@@ -81,11 +642,237 @@ proxies:
       ws-opts:
         headers:
             Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.86 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
         path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
       xudp: true
     - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_1|617KB/s|9%|TK-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG"
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_9|1.6MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 64.110.101.181
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_9|2.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 166.88.33.137
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.85 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_10|1.4MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT-US|GM-US|SP-US"
+      network: ws
+      port: "443"
+      server: 91.90.195.68
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.81 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F0\U0001F1F7KR_7|770KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺|GM-KR|CL-KR|SP-KR"
+      network: ws
+      port: "443"
+      server: 141.164.52.204
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1ED\U0001F1F0HK_8|607KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT-HK|CL-US|SP-HK"
+      network: ws
+      port: "443"
+      server: 45.196.235.64
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_11|1.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 172.86.105.183
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_12|2.2MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 66.42.125.21
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F8\U0001F1ECSG_8|2.9MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
+      network: ws
+      port: "443"
+      server: 152.175.67.17
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_13|516KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
+      network: ws
+      port: "443"
+      server: 68.183.21.100
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EF\U0001F1F5JP_10|4.3MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
+      network: ws
+      port: "443"
+      server: 54.168.245.61
+      servername: 5mnwt1op.pages.dev
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+      ws-opts:
+        headers:
+            Host: 5mnwt1op.pages.dev
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+      xudp: true
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_9|2.6MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 103.25.202.25
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_14|2.4MB/s|0%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 104.168.152.245
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F0\U0001F1F7KR_8|1.0MB/s|9%|YT-KR|GPT-KR"
+      network: ws
+      port: 443
+      server: 123.111.169.70
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1EF\U0001F1F5JP_11|628KB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-KR|GM-JP|SP-JP"
+      network: ws
+      port: 443
+      server: 138.2.52.92
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_10|979KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
       network: ws
       port: 443
       server: 139.180.159.58
@@ -99,10 +886,10 @@ proxies:
             Host: gz6pkib1.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_1|2.5MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      name: "\U0001F1F9\U0001F1FCTW_2|1.7MB/s|9%|TK-SG|YT-TW|NF-HK|D+-TW|GPT⁺-KR|GM-TW|SP-TW"
       network: ws
       port: 443
-      server: 172.212.108.47
+      server: 140.115.53.51
       servername: gz6pkib1.pages.dev
       tls: true
       type: vless
@@ -113,10 +900,388 @@ proxies:
             Host: gz6pkib1.pages.dev
         path: /?ed=2048
     - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_2|552KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-KR|SP-HK"
+      name: "\U0001F1F0\U0001F1F7KR_9|2.2MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT-KR|GM-KR|SP-KR"
+      network: ws
+      port: 443
+      server: 141.164.44.60
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_15|552KB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 142.4.38.198
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_11|882KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 143.198.212.193
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_12|549KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 149.28.148.20
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1EF\U0001F1F5JP_12|2.4MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-KR|GM-JP|SP-JP"
+      network: ws
+      port: 443
+      server: 152.69.200.164
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1ED\U0001F1F0HK_9|668KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-KR|SP-HK"
+      network: ws
+      port: 443
+      server: 162.159.128.1
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_16|518KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US"
+      network: ws
+      port: 443
+      server: 162.243.99.131
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_13|717KB/s|9%|TK-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 167.71.194.170
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1ED\U0001F1F0HK_10|2.5MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-KR|SP-HK"
+      network: ws
+      port: 443
+      server: 172.67.72.4
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_17|811KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 193.233.87.222
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_18|835KB/s|9%|YT-US|NF-US|D+-CA|GPT-CA|GM-CA|SP-US"
+      network: ws
+      port: 443
+      server: 198.23.187.242
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_19|1.2MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 198.46.139.188
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_20|739KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 216.155.157.220
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_21|1.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 45.15.124.116
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_22|1.7MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 45.65.9.36
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_14|582KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 45.76.178.112
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_15|2.1MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 5.223.21.240
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_16|645KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 443
+      server: 5.223.52.82
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1EF\U0001F1F5JP_13|3.2MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-KR|GM-JP|SP-JP"
+      network: ws
+      port: 443
+      server: 60.130.209.253
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_23|677KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 443
+      server: 95.182.101.185
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1ED\U0001F1F0HK_11|2.0MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-KR|SP-HK"
       network: ws
       port: 443
       server: cfip.1323123.xyz
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_24|532KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 144.202.88.11
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_25|820KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 159.54.182.204
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_26|2.0MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 173.249.206.215
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_27|2.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 185.173.145.150
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1F8\U0001F1ECSG_17|1.8MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
+      network: ws
+      port: 8443
+      server: 207.148.77.84
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_28|1.5MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 217.177.35.182
+      servername: gz6pkib1.pages.dev
+      tls: true
+      type: vless
+      udp: false
+      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+      ws-opts:
+        headers:
+            Host: gz6pkib1.pages.dev
+        path: /?ed=2048
+    - client-fingerprint: chrome
+      name: "\U0001F1FA\U0001F1F8US_29|1.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
+      network: ws
+      port: 8443
+      server: 23.27.245.165
       servername: gz6pkib1.pages.dev
       tls: true
       type: vless
