@@ -1,1293 +1,2764 @@
 proxies:
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_1|840KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT-HK|SP-HK"
-      network: ws
-      port: "443"
-      server: 172.67.72.4
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX2 Build/HUAWEITRT-LX2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/59.0.3071.125 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_2|585KB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
-      network: ws
-      port: "443"
-      server: 104.26.1.1
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_3|2.0MB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
-      network: ws
-      port: "443"
-      server: 162.159.128.1
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_1|3.7MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 54.199.129.8
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_1|628KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 193.233.87.222
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_2|2.9MB/s|9%|TK-SG|YT-CN|NF-JP|D+-JP|GPT⁺-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 52.193.226.127
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.111 Safari/537.36 MVisionPlayer/1.0.0.0
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_3|2.5MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 64.176.54.186
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_1|3.0MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|SP-KR"
-      network: ws
-      port: "443"
-      server: 54.116.249.102
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_2|753KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
-      network: ws
-      port: "443"
-      server: 158.247.220.241
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.1 Safari/533.2
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_4|3.2MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 64.176.44.23
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_3|2.8MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
-      network: ws
-      port: "443"
-      server: 54.180.151.15
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.94 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_5|2.6MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 161.33.29.51
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 5.1; A37f Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_6|670KB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 141.147.152.9
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_4|2.0MB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
-      network: ws
-      port: "443"
-      server: cf.877771.xyz
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.139 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_2|2.1MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 40.160.252.64
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_3|2.0MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 38.49.42.83
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_5|958KB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
-      network: ws
-      port: "443"
-      server: cf.0sm.com
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_1|2.5MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 103.25.202.25
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F9\U0001F1FCTW_1|1.2MB/s|9%|TK-SG|YT-TW|NF-HK|D+-TW|GM-TW|SP-TW"
-      network: ws
-      port: "443"
-      server: 140.115.53.51
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_2|765KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 18.143.168.219
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_4|1.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "8443"
-      server: 97.64.17.82
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.7 (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_5|867KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 158.94.173.145
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.75 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1E8\U0001F1E6CA_1|701KB/s|9%|YT-CA|NF-US|D+-US|GPT⁺|GM-US|CL-US|SP-CA"
-      network: ws
-      port: "443"
-      server: 23.95.148.8
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_4|1.2MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺-KR|GM-KR|CL-KR|SP-KR"
-      network: ws
-      port: "443"
-      server: 158.247.210.172
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_6|1.9MB/s|9%|TK-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 40.160.239.172
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_7|2.4MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 152.69.200.216
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.81 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_7|642KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|CL-US|SP-US"
-      network: ws
-      port: "2053"
-      server: 73.161.30.135
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_3|1.0MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 5.223.95.244
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.76 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_8|545KB/s|NF-US|GPT⁺-US|GM-US|CL-US"
-      network: ws
-      port: "8443"
-      server: 23.95.252.186
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_4|941KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 5.223.52.82
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_5|2.1MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 149.28.154.5
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_8|2.0MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 64.176.34.130
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_6|578KB/s|9%|TK-SG|NF-SG|D+-SG|GPT⁺-SG|CL-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 161.118.211.215
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.87 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_6|639KB/s|9%|TK-SG|YT-CN|NF-HK|D+-HK|SP-HK"
-      network: ws
-      port: "443"
-      server: 82.22.31.122
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_5|666KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT-KR|GM-KR|CL-KR|SP-KR"
-      network: ws
-      port: "443"
-      server: 141.164.44.60
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi 4X Build/N2G47H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_7|563KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 5.223.21.240
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_7|2.5MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|SP-HK"
-      network: ws
-      port: "443"
-      server: cloudflare.182682.xyz
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.139 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_6|928KB/s|9%"
-      network: ws
-      port: "443"
-      server: 140.245.65.122
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_9|1.6MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 64.110.101.181
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_9|2.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 166.88.33.137
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.85 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_10|1.4MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT-US|GM-US|SP-US"
-      network: ws
-      port: "443"
-      server: 91.90.195.68
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.81 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F0\U0001F1F7KR_7|770KB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT⁺|GM-KR|CL-KR|SP-KR"
-      network: ws
-      port: "443"
-      server: 141.164.52.204
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1ED\U0001F1F0HK_8|607KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT-HK|CL-US|SP-HK"
-      network: ws
-      port: "443"
-      server: 45.196.235.64
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_11|1.4MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 172.86.105.183
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_12|2.2MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 66.42.125.21
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1ECSG_8|2.9MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-SG|GM-SG|CL-SG|SP-SG"
-      network: ws
-      port: "443"
-      server: 152.175.67.17
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_13|516KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-US|GM-US|CL-US|SP-US"
-      network: ws
-      port: "443"
-      server: 68.183.21.100
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EF\U0001F1F5JP_10|4.3MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT⁺-JP|GM-JP|CL-JP|SP-JP"
-      network: ws
-      port: "443"
-      server: 54.168.245.61
-      servername: 5mnwt1op.pages.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
-      ws-opts:
-        headers:
-            Host: 5mnwt1op.pages.dev
-            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
-        path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_9|2.6MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 103.25.202.25
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_14|2.4MB/s|0%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 104.168.152.245
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F0\U0001F1F7KR_8|1.0MB/s|9%|YT-KR|GPT-KR"
-      network: ws
-      port: 443
-      server: 123.111.169.70
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1EF\U0001F1F5JP_11|628KB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-KR|GM-JP|SP-JP"
-      network: ws
-      port: 443
-      server: 138.2.52.92
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_10|979KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 139.180.159.58
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F9\U0001F1FCTW_2|1.7MB/s|9%|TK-SG|YT-TW|NF-HK|D+-TW|GPT⁺-KR|GM-TW|SP-TW"
-      network: ws
-      port: 443
-      server: 140.115.53.51
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F0\U0001F1F7KR_9|2.2MB/s|9%|TK-SG|YT-KR|NF-JP|D+-KR|GPT-KR|GM-KR|SP-KR"
-      network: ws
-      port: 443
-      server: 141.164.44.60
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_15|552KB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 142.4.38.198
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_11|882KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 143.198.212.193
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_12|549KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 149.28.148.20
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1EF\U0001F1F5JP_12|2.4MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-KR|GM-JP|SP-JP"
-      network: ws
-      port: 443
-      server: 152.69.200.164
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_9|668KB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-KR|SP-HK"
-      network: ws
-      port: 443
-      server: 162.159.128.1
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_16|518KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US"
-      network: ws
-      port: 443
-      server: 162.243.99.131
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_13|717KB/s|9%|TK-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 167.71.194.170
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_10|2.5MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-KR|SP-HK"
-      network: ws
-      port: 443
-      server: 172.67.72.4
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_17|811KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 193.233.87.222
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_18|835KB/s|9%|YT-US|NF-US|D+-CA|GPT-CA|GM-CA|SP-US"
-      network: ws
-      port: 443
-      server: 198.23.187.242
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_19|1.2MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 198.46.139.188
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_20|739KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 216.155.157.220
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_21|1.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 45.15.124.116
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_22|1.7MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 45.65.9.36
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_14|582KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 45.76.178.112
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_15|2.1MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 5.223.21.240
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_16|645KB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 443
-      server: 5.223.52.82
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1EF\U0001F1F5JP_13|3.2MB/s|9%|TK-SG|YT-JP|NF-JP|D+-JP|GPT-KR|GM-JP|SP-JP"
-      network: ws
-      port: 443
-      server: 60.130.209.253
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_23|677KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 443
-      server: 95.182.101.185
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_11|2.0MB/s|9%|TK-SG|YT-HK|NF-HK|D+-HK|GPT⁺-KR|SP-HK"
-      network: ws
-      port: 443
-      server: cfip.1323123.xyz
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_24|532KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 8443
-      server: 144.202.88.11
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_25|820KB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 8443
-      server: 159.54.182.204
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_26|2.0MB/s|9%|TK-US|YT-US|NF-US|D+-US|GPT-CA|GM-US|SP-US"
-      network: ws
-      port: 8443
-      server: 173.249.206.215
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_27|2.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
-      network: ws
-      port: 8443
-      server: 185.173.145.150
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_17|1.8MB/s|9%|TK-SG|YT-SG|NF-SG|D+-SG|GPT⁺-KR|GM-SG|SP-SG"
-      network: ws
-      port: 8443
-      server: 207.148.77.84
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_28|1.5MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GM-US|SP-US"
-      network: ws
-      port: 8443
-      server: 217.177.35.182
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_29|1.3MB/s|9%|TK-TTP|YT-US|NF-US|D+-US|GPT⁺-CA|GM-US|SP-US"
-      network: ws
-      port: 8443
-      server: 23.27.245.165
-      servername: gz6pkib1.pages.dev
-      tls: true
-      type: vless
-      udp: false
-      uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
-      ws-opts:
-        headers:
-            Host: gz6pkib1.pages.dev
-        path: /?ed=2048
+  - name: "AmneziaWG-1"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: engage.cloudflareclient.com
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 23, jmax: 76, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770563616e766103636f6d0000010001c00c0001000100000708000468106670>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-2"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: engage.cloudflareclient.com
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 13, jmax: 99, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770a636c6f7564666c61726503636f6d0000010001c00c0001000100000078000468107c60>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-3"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: engage.cloudflareclient.com
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 33, jmax: 93, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770563616e766103636f6d0000010001c00c000100010000003c000468106770>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-4"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: engage.cloudflareclient.com
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 30, jmax: 60, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000000780004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-5"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.6.112.253
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 47, jmax: 94, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000025800046813fb0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-6"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.6.112.253
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 14, jmax: 76, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000070800046813fb0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-7"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.6.112.253
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 30, jmax: 67, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x818000010001000000000377777705736865696e03636f6d0000010001c00c000100010000012c0004681201ed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-8"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.6.112.253
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 29, jmax: 51, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770a636c6f7564666c61726503636f6d0000010001c00c0001000100000258000468107b60>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-9"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.70.161
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 18, jmax: 57, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770563616e766103636f6d0000010001c00c0001000100000708000468106670>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-10"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.70.161
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 19, jmax: 42, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770d6d6164652d696e2d6368696e6103636f6d0000010001c00c0001000100000e10000468120fba>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-11"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.70.161
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 48, jmax: 82, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777057564656d7903636f6d0000010001c00c0001000100000258000468108eed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-12"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.70.161
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 39, jmax: 100, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770a636c6f7564666c61726503636f6d0000010001c00c000100010000003c000468107c60>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-13"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.146.159
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 47, jmax: 100, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c000100010000003c0004681206a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-14"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.146.159
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 25, jmax: 52, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770d6d6164652d696e2d6368696e6103636f6d0000010001c00c0001000100000e10000468120fba>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-15"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.146.159
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 39, jmax: 77, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x818000010001000000000377777705736865696e03636f6d0000010001c00c000100010000003c0004681200ed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-16"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.34.146.159
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 11, jmax: 42, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770c6469676974616c6f6365616e03636f6d0000010001c00c000100010000007800046813ad44>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-17"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.35.211.103
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 35, jmax: 60, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770d6d6164652d696e2d6368696e6103636f6d0000010001c00c000100010000012c000468120fba>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-18"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.35.211.103
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 50, jmax: 77, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770a636c6f7564666c61726503636f6d0000010001c00c0001000100000078000468107b60>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-19"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.35.211.103
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 21, jmax: 61, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000070800046813fb0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-20"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.35.211.103
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 36, jmax: 68, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777056966616e7203636f6d0000010001c00c00010001000007080004ac4284a6>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-21"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.125.75
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 39, jmax: 87, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000038400046813fa0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-22"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.125.75
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 10, jmax: 43, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777057564656d7903636f6d0000010001c00c0001000100000e10000468108fed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-23"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.125.75
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 33, jmax: 61, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x818000010001000000000377777705736865696e03636f6d0000010001c00c00010001000007080004681200ed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-24"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.125.75
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 33, jmax: 63, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000003c00046813fb0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-25"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.204.201
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 30, jmax: 92, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c000100010000003c0004681206a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-26"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.204.201
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 14, jmax: 72, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000007080004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-27"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.204.201
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 42, jmax: 84, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c0001000100000e100004681207a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-28"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.204.201
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 26, jmax: 48, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777057564656d7903636f6d0000010001c00c0001000100000708000468108fed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-29"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.214.222
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 28, jmax: 93, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000012c00046813fb0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-30"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.214.222
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 21, jmax: 89, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770773686f7069667903636f6d0000010001c00c00010001000007080004ac40915d>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-31"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.214.222
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 10, jmax: 89, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x818000010001000000000377777705736865696e03636f6d0000010001c00c0001000100000e100004681201ed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-32"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.39.214.222
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 43, jmax: 70, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c00010001000007080004681207a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-33"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.47.69.155
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 20, jmax: 47, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x818000010001000000000377777705736865696e03636f6d0000010001c00c00010001000007080004681201ed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-34"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.47.69.155
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 29, jmax: 71, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770773686f7069667903636f6d0000010001c00c0001000100000384000468122aa3>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-35"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.47.69.155
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 42, jmax: 80, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770563616e766103636f6d0000010001c00c0001000100000384000468106770>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-36"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 8.47.69.155
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 15, jmax: 84, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770563616e766103636f6d0000010001c00c0001000100000384000468106770>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-37"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.192.177
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 37, jmax: 83, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000007080004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-38"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.192.177
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 50, jmax: 86, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000025800046813fa0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-39"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.192.177
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 10, jmax: 80, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777057564656d7903636f6d0000010001c00c0001000100000e10000468108fed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-40"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.192.177
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 46, jmax: 81, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c00010001000002580004681206a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-41"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.193.52
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 15, jmax: 53, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777057564656d7903636f6d0000010001c00c000100010000003c000468108eed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-42"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.193.52
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 14, jmax: 97, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000003840004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-43"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.193.52
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 11, jmax: 52, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000003840004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-44"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.193.52
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 40, jmax: 85, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000007080004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-45"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.195.177
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 35, jmax: 67, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777056966616e7203636f6d0000010001c00c0001000100000e100004ac4284a6>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-46"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.195.177
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 19, jmax: 66, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c00010001000002580004681207a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-47"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.195.177
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 42, jmax: 91, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000070800046813fb0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-48"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 162.159.195.177
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 29, jmax: 91, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000007080004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-49"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.96.29
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 20, jmax: 90, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770773686f7069667903636f6d0000010001c00c000100010000012c0004ac40915d>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-50"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.96.29
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 49, jmax: 93, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770d6d6164652d696e2d6368696e6103636f6d0000010001c00c0001000100000258000468120fba>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-51"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.96.29
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 31, jmax: 89, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c00010001000003840004681206a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-52"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.96.29
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 43, jmax: 93, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770563616e766103636f6d0000010001c00c0001000100000258000468106670>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-53"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.97.40
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 41, jmax: 87, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777056966616e7203636f6d0000010001c00c0001000100000e100004ac4284a6>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-54"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.97.40
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 16, jmax: 42, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777056966616e7203636f6d0000010001c00c000100010000012c0004ac428c48>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-55"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.97.40
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 16, jmax: 71, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777096e616d65636865617003636f6d0000010001c00c000100010000025800046813fb0a>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-56"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.97.40
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 40, jmax: 79, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770670617970616c03636f6d0000010001c00c00010001000007080004681207a8>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-57"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.98.235
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 43, jmax: 82, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777057564656d7903636f6d0000010001c00c0001000100000258000468108fed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-58"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.98.235
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 12, jmax: 70, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770773686f7069667903636f6d0000010001c00c0001000100000e100004ac40915d>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-59"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.98.235
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 22, jmax: 64, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770d6d6164652d696e2d6368696e6103636f6d0000010001c00c0001000100000384000468120eba>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-60"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.98.235
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 30, jmax: 71, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770563616e766103636f6d0000010001c00c000100010000003c000468106770>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-61"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.99.106
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 40, jmax: 67, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770c6469676974616c6f6365616e03636f6d0000010001c00c000100010000025800046813ad44>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-62"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.99.106
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 17, jmax: 91, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770773686f7069667903636f6d0000010001c00c000100010000003c0004ac40915d>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-63"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.99.106
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 25, jmax: 60, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c000100010000012c0004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-64"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 188.114.99.106
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 17, jmax: 75, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777057564656d7903636f6d0000010001c00c0001000100000708000468108fed>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-65"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d0:5252:fe17:c8f:8b27:407d
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 45, jmax: 85, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777056966616e7203636f6d0000010001c00c00010001000007080004ac428c48>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-66"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d0:5252:fe17:c8f:8b27:407d
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 48, jmax: 95, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770d6d6164652d696e2d6368696e6103636f6d0000010001c00c0001000100000e10000468120fba>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-67"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d0:5252:fe17:c8f:8b27:407d
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 14, jmax: 95, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770773686f7069667903636f6d0000010001c00c000100010000003c0004ac40915d>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-68"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d0:5252:fe17:c8f:8b27:407d
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 4, jmin: 15, jmax: 82, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000002580004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-69"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d1:6c8b:17fe:faca:3b7:4066
+        port: 2408
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 13, jmax: 86, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770c6469676974616c6f6365616e03636f6d0000010001c00c000100010000003c00046813ae44>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-70"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d1:6c8b:17fe:faca:3b7:4066
+        port: 500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 40, jmax: 62, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x81800001000100000000037777770d6d6164652d696e2d6368696e6103636f6d0000010001c00c0001000100000258000468120eba>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-71"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d1:6c8b:17fe:faca:3b7:4066
+        port: 1701
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 6, jmin: 45, jmax: 80, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777066769746c616203636f6d0000010001c00c00010001000007080004ac41fb4e>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "AmneziaWG-72"
+    type: wireguard
+    private-key: "mPqhimLW5xJZ2bi4xy8xNsjPF/e5syL8bVotb0+Ld+0="
+    ip: 172.16.0.2
+    peers:
+      - server: 2606:4700:d1:6c8b:17fe:faca:3b7:4066
+        port: 4500
+        public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+        reserved: [170, 191, 220]
+        allowed-ips: ['0.0.0.0/0']
+        persistent-keepalive: 25
+    amnezia-wg-option: {jc: 5, jmin: 10, jmax: 66, s1: 0, s2: 0, h1: 1, h2: 2, h3: 3, h4: 4, i1: "<r 2><b 0x8180000100010000000003777777056966616e7203636f6d0000010001c00c00010001000002580004ac428c48>"}
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-1"
+    type: masque
+    server: 162.159.198.218
+    port: 443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: gw-c-jp.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-2"
+    type: masque
+    server: 162.159.198.218
+    port: 500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: influencer-program.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-3"
+    type: masque
+    server: 162.159.198.218
+    port: 1701
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: global.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-4"
+    type: masque
+    server: 162.159.198.218
+    port: 4500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: mx.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-5"
+    type: masque
+    server: 162.159.198.218
+    port: 4443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-6"
+    type: masque
+    server: 162.159.198.218
+    port: 8443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: ch.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-7"
+    type: masque
+    server: 162.159.198.218
+    port: 8095
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: gw-c-qa.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-8"
+    type: masque
+    server: 162.159.199.241
+    port: 443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: gw-euo.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-9"
+    type: masque
+    server: 162.159.199.241
+    port: 500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: matk-us-ds.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-10"
+    type: masque
+    server: 162.159.199.241
+    port: 1701
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: br.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-11"
+    type: masque
+    server: 162.159.199.241
+    port: 4500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: fr.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-12"
+    type: masque
+    server: 162.159.199.241
+    port: 4443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: eu.pftk.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-13"
+    type: masque
+    server: 162.159.199.241
+    port: 8443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: o1.ptr4103.order.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-14"
+    type: masque
+    server: 162.159.199.241
+    port: 8095
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: app.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-15"
+    type: masque
+    server: 2606:4700:103:4e39:e93:e41a:94e6:8b78
+    port: 443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: pl.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-16"
+    type: masque
+    server: 2606:4700:103:4e39:e93:e41a:94e6:8b78
+    port: 500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: adtk-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-17"
+    type: masque
+    server: 2606:4700:103:4e39:e93:e41a:94e6:8b78
+    port: 1701
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: dbm.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-18"
+    type: masque
+    server: 2606:4700:103:4e39:e93:e41a:94e6:8b78
+    port: 4500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: doh.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-19"
+    type: masque
+    server: 2606:4700:103:4e39:e93:e41a:94e6:8b78
+    port: 4443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: uk.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-20"
+    type: masque
+    server: 2606:4700:103:4e39:e93:e41a:94e6:8b78
+    port: 8443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: gw-c-us-isp.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-21"
+    type: masque
+    server: 2606:4700:103:4e39:e93:e41a:94e6:8b78
+    port: 8095
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: ch.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-22"
+    type: masque
+    server: 2606:4700:104:b3ca:fa6:b440:f55f:d6e6
+    port: 443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: mxmail-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-23"
+    type: masque
+    server: 2606:4700:104:b3ca:fa6:b440:f55f:d6e6
+    port: 500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: jobs.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-24"
+    type: masque
+    server: 2606:4700:104:b3ca:fa6:b440:f55f:d6e6
+    port: 1701
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: mxmail-usg.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-25"
+    type: masque
+    server: 2606:4700:104:b3ca:fa6:b440:f55f:d6e6
+    port: 4500
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: global.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-26"
+    type: masque
+    server: 2606:4700:104:b3ca:fa6:b440:f55f:d6e6
+    port: 4443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: api-euo.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-27"
+    type: masque
+    server: 2606:4700:104:b3ca:fa6:b440:f55f:d6e6
+    port: 8443
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: qa.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H2-28"
+    type: masque
+    server: 2606:4700:104:b3ca:fa6:b440:f55f:d6e6
+    port: 8095
+    network: h2
+    uri: https://cloudflareaccess.com
+    sni: mxmail-market-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-1"
+    type: masque
+    server: 162.159.198.1
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: mxmail-eu.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-2"
+    type: masque
+    server: 162.159.198.1
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: sg.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-3"
+    type: masque
+    server: 162.159.198.1
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: o1.ptr4103.order.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-4"
+    type: masque
+    server: 162.159.198.1
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: mail-252-217.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-5"
+    type: masque
+    server: 162.159.198.1
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: seller-eu.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-6"
+    type: masque
+    server: 162.159.198.1
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: us.ads.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-7"
+    type: masque
+    server: 162.159.198.1
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: mxmail-market.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-8"
+    type: masque
+    server: 162.159.198.2
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: locale.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-9"
+    type: masque
+    server: 162.159.198.2
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: o5.ptr9479.order.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-10"
+    type: masque
+    server: 162.159.198.2
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: gslb.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-11"
+    type: masque
+    server: 162.159.198.2
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: gw-b-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-12"
+    type: masque
+    server: 162.159.198.2
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: api-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-13"
+    type: masque
+    server: 162.159.198.2
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: eu.thtk.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-14"
+    type: masque
+    server: 162.159.198.2
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: pt.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-15"
+    type: masque
+    server: 162.159.199.1
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: br.thtk.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-16"
+    type: masque
+    server: 162.159.199.1
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: us.thtk.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-17"
+    type: masque
+    server: 162.159.199.1
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-18"
+    type: masque
+    server: 162.159.199.1
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: tax-da.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-19"
+    type: masque
+    server: 162.159.199.1
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: jobs.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-20"
+    type: masque
+    server: 162.159.199.1
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: docs.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-21"
+    type: masque
+    server: 162.159.199.1
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: docs.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-22"
+    type: masque
+    server: 162.159.199.2
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: api.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-23"
+    type: masque
+    server: 162.159.199.2
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: docs.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-24"
+    type: masque
+    server: 162.159.199.2
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: research.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-25"
+    type: masque
+    server: 162.159.199.2
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: mxmail-market-or.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-26"
+    type: masque
+    server: 162.159.199.2
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: gw-default-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-27"
+    type: masque
+    server: 162.159.199.2
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: gw-cfile-eu.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-28"
+    type: masque
+    server: 162.159.199.2
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: global.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-29"
+    type: masque
+    server: 2606:4700:103::1
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: o2.ptr1101.order.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-30"
+    type: masque
+    server: 2606:4700:103::1
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: gw-c-eu.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-31"
+    type: masque
+    server: 2606:4700:103::1
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: gw-default-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-32"
+    type: masque
+    server: 2606:4700:103::1
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: mxmail-eu.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-33"
+    type: masque
+    server: 2606:4700:103::1
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: app.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-34"
+    type: masque
+    server: 2606:4700:103::1
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: es.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-35"
+    type: masque
+    server: 2606:4700:103::1
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: mxmail-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-36"
+    type: masque
+    server: 2606:4700:103::2
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: api.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-37"
+    type: masque
+    server: 2606:4700:103::2
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: agentseller-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-38"
+    type: masque
+    server: 2606:4700:103::2
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: api.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-39"
+    type: masque
+    server: 2606:4700:103::2
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: mxmail-market-or.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-40"
+    type: masque
+    server: 2606:4700:103::2
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: gw-eu.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-41"
+    type: masque
+    server: 2606:4700:103::2
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: www.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-42"
+    type: masque
+    server: 2606:4700:103::2
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: agentpartner.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-43"
+    type: masque
+    server: 2606:4700:104::1
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: o5.ptr9479.order.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-44"
+    type: masque
+    server: 2606:4700:104::1
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: br.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-45"
+    type: masque
+    server: 2606:4700:104::1
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: api-euo.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-46"
+    type: masque
+    server: 2606:4700:104::1
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: api-usg.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-47"
+    type: masque
+    server: 2606:4700:104::1
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: api-euo.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-48"
+    type: masque
+    server: 2606:4700:104::1
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: gw-c-eu-isp.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-49"
+    type: masque
+    server: 2606:4700:104::1
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: gtm.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-50"
+    type: masque
+    server: 2606:4700:104::2
+    port: 443
+    uri: https://cloudflareaccess.com
+    sni: gw-cfile-eu.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-51"
+    type: masque
+    server: 2606:4700:104::2
+    port: 500
+    uri: https://cloudflareaccess.com
+    sni: uk.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-52"
+    type: masque
+    server: 2606:4700:104::2
+    port: 1701
+    uri: https://cloudflareaccess.com
+    sni: gw-c-sg.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-53"
+    type: masque
+    server: 2606:4700:104::2
+    port: 4500
+    uri: https://cloudflareaccess.com
+    sni: o2.ptr1101.order.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-54"
+    type: masque
+    server: 2606:4700:104::2
+    port: 4443
+    uri: https://cloudflareaccess.com
+    sni: es.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-55"
+    type: masque
+    server: 2606:4700:104::2
+    port: 8443
+    uri: https://cloudflareaccess.com
+    sni: gw-c-us.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+
+  - name: "MASQUE_H3-56"
+    type: masque
+    server: 2606:4700:104::2
+    port: 8095
+    uri: https://cloudflareaccess.com
+    sni: nz.temu.com
+    private-key: "MHcCAQEEIPlJsOiq1r2N4dZs54dacIuCyZFeqtjim3KEDyRexGq3oAoGCCqGSM49AwEHoUQDQgAEtvLUPIbb18cFTMvC9SI5b8AyexQlc3BFH9cJhS4Tf3jspz1xAtHuWYBlnBNvijtBDgQX33zE3rpMPno4IBcIaA=="
+    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
+    ip: 172.16.0.2
+    congestion-controller: bbr
+    ip-stack:
+      mode: auto
+    handshake-timeout: 5
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    dns: [ 1.1.1.1, 8.8.8.8 ]
